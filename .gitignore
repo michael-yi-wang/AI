@@ -1,0 +1,13 @@
+# AI Agent
+
+/CLAUDE.md
+/GEMINI.md
+
+# Log Files
+*.Log
+
+#CSV Files
+*.csv
+
+#.DS_Store
+.DS_Store
