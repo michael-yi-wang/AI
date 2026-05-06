@@ -1,0 +1,6 @@
+# 1. Force Markdown to be counted as a primary language
+*.md linguist-detectable=true
+
+# 2. Tell GitHub to ignore JavaScript files in the language bar
+*.js linguist-vendored
+*.jsx linguist-vendored
